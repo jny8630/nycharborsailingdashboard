@@ -1,12 +1,12 @@
 {
-  "week": 47,
+  "week": 48,
   "year": 2026,
-  "generated_utc": "2026-11-27T23:49:05Z",
-  "pdf_url": "https://www.navcen.uscg.gov/sites/default/files/pdf/lnms/lnm01472026.pdf",
+  "generated_utc": "2026-12-04T22:52:41Z",
+  "pdf_url": "https://www.navcen.uscg.gov/sites/default/files/pdf/lnms/lnm01482026.pdf",
   "model": "text-parser",
   "skipped": [
     {
-      "week": 48,
+      "week": 49,
       "year": 2026,
       "reason": "not_posted"
     }
@@ -21,122 +21,101 @@
     },
     {
       "chart": null,
-      "summary": "2026-10-06 To: 2026-12-01 Location: 40.590733, -73.819756 Bridge Name: Cross Bay Blvd Bridge From Lat::30 am to 3:30 pm, a contractor will be performing a repair and inspection of underwater pile and pile caps at the Cross Bay Blvd Bridge across Jamaica Bay at mile 6.0, in Queens, NY. The contractor will be utilizing a pile master 31\u2019 Reg Lon:\n#NY5573GZ and a Steel pontoon \u201cCaptain Carter\u201d Reg\u2026",
-      "status": "ACTIVE",
-      "since": "2026-10-06",
-      "location": "Beach Channel Lighted Buoy 5 34405 MISSING FD"
-    },
-    {
-      "chart": null,
-      "summary": "Bristol Harbor\nPrivate Discrepancies\nBristol Harbor East Channel Buoy 9 18194..: 2025-11-14 To: 2026-12-31 Location: 41-39-45..964W Jaia Robotics will be Lat::00am to 7:00pm. . Lon:\n-: 2027-02-01 To: 2027-11-30 Location: 40.828094, -73.9338 Bridge Name: Macombs Dam Bridge The Lat:\nCoast Guard proposes to temporarily modify the operating regulation that governs the Macombs Dam Bridge across the\u2026",
+      "summary": "Bridgeport Harbor Light 7 24605 LT EXT FD\nBridgeport Harbor Channel Lighted Buoy 13 24640 LT EXT FD\nBristol Harbor\nPrivate Discrepancies\nBristol Harbor East Channel Buoy 9 18194..: 2025-11-14 To: 2026-12-31 Location: 41-39-45..964W Jaia Robotics will be Lat::00am to 7:00pm. . Lon:\n-: 2027-02-01 To: 2027-11-30 Location: 40.828094, -73.9338 Bridge Name: Macombs Dam Bridge The Lat:\nCoast Guard\u2026",
       "status": "TEMPORARY",
       "since": "2025-11-14",
-      "location": "Bristol Harbor"
+      "location": "Bridgeport Harbor Light 7 24605 LT EXT FD"
     },
     {
       "chart": null,
-      "summary": "2026-11-10 To: Lat:: 40-40-58..800W Mariners are advised that marine demolition and construction operations will Construction (Excluding (Excluding be conducted at Yankee Pier, Governors Island, near Craig Road South and Half Moon Road, in the vicinity of Lon:\u00b0from November 10, 2026, through December 6, 2028. Work includes demolition of existing piers and a boat hoist, as -Manmade Reefs, Riprap,\u2026",
+      "summary": "2026-10-29 To: Lat:: 40-41-11..576W Mariners are advised that marine demolition and construction operations will Construction (Excluding (Excluding be conducted at Yankee Pier, Governors Island, near Craig Road South and Division Road, Brooklyn, New York, at approximate Lon:\u00b0. Work includes demolition of the existing pier and removal of a ferry barge, followed by -Manmade Reefs, Riprap,\u2026",
       "status": "ACTIVE",
-      "since": "2026-11-10",
+      "since": "2026-10-29",
       "location": "Main Channel - Buttermilk"
     },
     {
       "chart": null,
-      "summary": "2026-09-29 To: 2026-12-31 Location: 40.727531, -73.92891 Bridge Name: Lat:\nKosciusko Bridge From October 5, 2026 through December 30, 2026 between 9am to 3pm, contractors will be inspecting the Kosciuszko Bridge across Newtown Creek at mile 2.1, in Queens, NY. The contractor will be utilizing a 60\u2019 Under Bridge Lon:\nInspection Unit (UBIU) with manlift. Mariners requiring full vertical clearance\u2026",
+      "summary": "2026-06-15 To: 2027-01-01 Location: 40-48-01..420W Bridge Name: Lat::00 a.m. and 4:00 p.m., a barge with manlift will be operated under 125th St. (RFK) Bridge over Harlem River at mile 1.3 to perform inspections. Mariners requiring full horizontalLon:\nclearance can contact the contractor via marine radio VHF-FM Ch.. The barge with manlift will be -moved out of the navigable channel after work\u2026",
       "status": "ACTIVE",
-      "since": "2026-09-29",
-      "location": "East River"
+      "since": "2026-06-15",
+      "location": "Main Channel - East River Main Bridges"
     },
     {
       "chart": null,
-      "summary": "2026-07-20 Lat::. The project, managed by Grace Industries LLC, will take place at coordinates -from July 20, 2026, through December 31, 2026. Operations are scheduled Monday through Saturday, 6:00 AM to 6:00 PM, with cranes and material barges present at the site. Mariners in the area are advised to use slow speed (\u201cslowbell\u201d) near the\ncrane operations and may contact the operation via marine\u2026",
+      "summary": "2026-09-08 Lat:: 2027-06-30 Location: 40-48-05..992W Mariners are advised that Trevcon Construction Company LLC will :. Operations are scheduled daily from 0500 to 1800 in the vicinity of-48\u203206\u2033N, 53\u203223\u2033W. Applicable chart number is US5NYCFH. Equipment on scene will include a crane barge, material barge, and diving equipment. Mariners transiting the area are requested to exercise caution, proceed\u2026",
       "status": "ACTIVE",
-      "since": "2026-07-20",
+      "since": "2026-09-08",
       "location": "Main Channel - East River"
     },
     {
       "chart": null,
-      "summary": "2026-07-23 To: 2026-12-01 Location: 40-35-09..320W Bridge Name: Belt Pkwy Lat:\u2019 manlift will be utilized to inspect the Belt Parkway across Hendrix Creek at mile 0. Mariners requiring full vertical and horizontal clearance can contact the contractor via marine Lon:. Mariners are advised to exercise caution and reduce wake -when transiting the area. : 2026-11-09 To: 2027-04-01 Mariners are advised\u2026",
+      "summary": "2026-11-09 To: 2027-04-01 Mariners are advised that coastal Lat:.1N, Construction (Excluding (Excluding Bridges)073-47-01.9W, from November 9, 2026, through March 31, 2027, or sooner. The project involves installation of a stone sill to retain Lon:. Operations are expected Monday through Friday, from 7 a.m. to 3 p.m.; however, work hours -may vary based on tidal conditions. Equipment on scene may\u2026",
       "status": "ACTIVE",
-      "since": "2026-07-23",
-      "location": "Gerritsen Inlet"
+      "since": "2026-11-09",
+      "location": "Goodwives River Approach"
     },
     {
       "chart": null,
-      "summary": "2026-10-08 To: 2027-03-01 Location: 40.75343, -74.09542 Bridge Name: Amtrak Portal Lat:.0 commenced on October 9, 2026. To accommodate the demolition of the drawbridge superstructure, the Coast Guard has issued a temporary deviation from the Lon:\nregulation governing the operation of the moveable bridge. Under this temporary deviation, the bridge may remain in the closed -position from October 9,\u2026",
+      "summary": "Newark Bay - Hackensack Bridges From November 16, 2026, to December 31, 2026, between 7:00 am to 5:00 pm, a contractor will be performing a dive inspection of Lat:.7, between Secaucus and East Rutherford, New Jersey. The contractor will be utilizing a Tri Hull 18\u2019 safety boat, \u201cBrazil\u201d, for this inspection. Mariners requiring full horizontal clearance can contact the contractor Lon:. Mariners are\u2026",
+      "status": "ACTIVE",
+      "since": "2025-07-08",
+      "location": "Newark Bay - Hackensack Bridges"
+    },
+    {
+      "chart": null,
+      "summary": "2026-02-17 To: Lat:: 41-59-01..408W Bank Stabilization operations will be conducted north of the Kingston .240N, 073-57-9.794W, from February 17, 2026, to January Lon:. Work will be conducted withing the Town of Ulster allowable work hours between 7:00 am to 10:00 pm. Equipment on -scene will be, Long reach excavators from upland at first and possibly on a barge if necessary. All work will be\u2026",
+      "status": "ACTIVE",
+      "since": "2026-02-17",
+      "location": "Main Channel - Hudson"
+    },
+    {
+      "chart": null,
+      "summary": "2026-01-06 To:.: 40-45-20.32N 074-00-23.84W; 40-45-18.89N, 074-00-48.18W; 40-45-13.80N 074-00-48.64W;\n40-45-12.40N. 074-00-28.47W. The USCG has established a Safety Zone, 33 CFR 165.T01-0336 Safety Zone; Hudson River,\nManhattan, NY. Mariners transiting west of the safety zone should proceed at a speed to minimize potential wake or surge damage\nto the vessels working the construction area. There\u2026",
       "status": "TEMPORARY",
-      "since": "2026-10-08",
-      "location": "Newark Bay - Hackensack Bridges Hackensack"
-    },
-    {
-      "chart": null,
-      "summary": "\u00a7 165.T01-0336 Safety Zone; Hudson River, Manhattan, NY (a) Location.: All waters of the Hudson River from surface to bottom, encompassed by a line connecting the following points beginning at\n45\u203220.32\u2033 N, 00\u203223.84\u2033 W; thence to 45\u203223.34\u2033 N, 00\u203230.60\u2033 W; thence to 45\u203224.03\u2033 N, 00\u203240.85\u2033 W; thence to\n45\u203218.89\u2033 N, 00\u203248.18\u2033 W; thence to 45\u203213.80\u2033 N, 00\u2032thence to 45\u203208.03\u2033 N, 00\u203246.44\u2033 W; thence\u2026",
-      "status": "ACTIVE",
-      "since": "2026-09-07",
+      "since": "2026-01-06",
       "location": "Main Channel - Hudson"
     },
     {
       "chart": null,
-      "summary": "2026-08-28 To: 2027-12-31 Location: 42-29-01.:.784W Carver Companies will conduct maintenance dredging operations at the Port of Coeymans on the Hudson River, New York, \u00b0(42.483737N, 73.787440W). Operations are scheduled to begin September Lon:\nBridges) 1, 2026, and continue through December 31, 2027, operating 24 hours per day, 7 days per week. Vessels may contact the operation -on VHF-FM\u2026",
+      "summary": "2024-10-02 To::00am to 3:00pm. Equipment on scene will be a crane and\nmaterial barges. Mariners are urged to use extreme caution and transit the area at their slowest safe speed to create minimum wake\nafter passing arrangements have been made.: 2026-06-26 To: 2026-07-04 Location: LARCHMONT, NY \u2013 LARCHMONT HARBOR \u2013 LONG\nLarchmont Harbor East ISLAND SOUND - FIREWORKS SAFETY ZONE Details::00 p.m.\u2026",
       "status": "ACTIVE",
-      "since": "2026-08-28",
-      "location": "Main Channel - Hudson"
+      "since": "2024-10-02",
+      "location": "Kill Van Kull"
     },
     {
       "chart": "13275",
-      "summary": "Private Discrepancies\nLiberty Island Security Zone Buoy LISZ1 37247 OFF STA PA\nPier 9 Northeast Lighted Hazard Buoy null MISSING PA\nEllis Island Security Zone Buoy ELSZ1 35006 MISSING PA\nEllis Island Security Zone Buoy ELSZ2 35006.1 MISSING PA\nEllis Island Security Zone Buoy ELSZ7 35006.6 MISSING PA\nEllis Island Security Zone Buoy ELSZ10 35006.9 MISSING PA\nLiberty Island Security Zone Buoy LISZ2\u2026",
+      "summary": "Private Discrepancies\nPier 9 Northeast Lighted Hazard Buoy null MISSING PA\nEllis Island Security Zone Buoy ELSZ1 35006 MISSING PA\nEllis Island Security Zone Buoy ELSZ10 35006.9 MISSING PA\nEllis Island Security Zone Buoy ELSZ7 35006.6 MISSING PA\nEllis Island Security Zone Buoy ELSZ2 35006.1 MISSING PA\nLiberty Island Security Zone Buoy LISZ2 37247.1 MISSING PA\nLiberty Island Security Zone Buoy\u2026",
       "status": "ACTIVE",
       "since": "2026-09-15",
       "location": "Private Discrepancies"
     },
     {
       "chart": null,
-      "summary": "2026-11-01To:#2 and Graving Dock #3... Mariners are advised to transit the area at the slowest safe speed, minimize wake, and proceed\nwith caution. Project vessels will monitor VHF-FM Channels 16 and 13, with a designated working channel to be established. Passing\narrangements should be coordinated via VHF radio, or in advance by telephone when necessary, and approximately 30 minutes may\u2026",
-      "status": "ACTIVE",
-      "since": "2026-11-01",
-      "location": "New London Harbor"
-    },
-    {
-      "chart": null,
-      "summary": "2026-12-03 To: 2027-01-31 H & L Contracting LLC will conduct maintenance\nRaritan Construction dredging in Pew\u2019s Creek Channel and Monmouth Cove Marina, from 26\u203224.97\u2033N, 06\u203214.11\u2033W to 26\u203246.07\u2033N, 06\u203204.86\u2033. Operations will occur 24 hours a day, seven days a week. The cutter suction dredge GREAT GUN, two\nConstruction Bridges) floating booster pumps, a 30-foot by 90-foot excavator barge, support\u2026",
-      "status": "ACTIVE",
-      "since": "2026-12-03",
-      "location": "Raritan Bay"
-    },
-    {
-      "chart": null,
-      "summary": "Raritan River Cutoff Channel - Bridges The TIR published in the Federal Register at https://www.govinfo..pdf.. This establishes a RNA from 12:01 a.m. on April 15,\nNotice 2026, until 11:59 p.m. on June 30, 2030. ADDRESSES: You may submit comments at https://www.regulations.gov. See the \u2018\u2018Public\nParticipation and Request for Comments\u2019\u2019 portion of the SUPPLEMENTARY INFORMATION section for further\u2026",
+      "summary": "Raritan River\nRaritan River Cutoff Channel - Bridges Construction and demolition operations to replace the Raritan River Railroad Bridge commenced on April 1, 2026, and will continue Lat:\nRaritan through January 18, 2030. A channel closure is tentatively scheduled for the week of December 7, 2026. The actual closure date will be . Operations through December 2026 include Lon:\ncounterweight\u2026",
       "status": "TEMPORARY",
       "since": "2026-05-05",
-      "location": "Raritan River Cutoff Channel - Bridges The TIR published in "
-    },
-    {
-      "chart": "13275",
-      "summary": "Sandy Hook Bay\nAnchorage Buoy E 35525 MISSING FD\nPrivate Discrepancies\nAtlantic Highlands Light 4 35596.: 2026-09-02 To: 2027-03-01 Location: 41-39-23..712W Aid Name: Lat:\nSubmerged Lands Act (SLA) - Saquatucket of Change Saquatucket Harbor Buoy 1 LLNR: 14030 Action: CHANGE Action Type Change Light System Primary The U.S. Coast Guard will : CHANGE Saquatucket Harbor Buoy 1 (LLNR 14030) from an\u2026",
-      "status": "ACTIVE",
-      "since": "2026-09-02",
-      "location": "Sandy Hook Bay"
+      "location": "Raritan River"
     },
     {
       "chart": null,
-      "summary": "Sector New York, Submerged Lands Act (SLA)\nPrivate Discrepancies\nEmpire Offshore Wind WTG C12 604.: 2026-11-18 To::00am, November 18, 2026, to 8:00am, November 25, 2026, Mariners are to avoid transiting within 500 meters of the\nZone following positions: C09: 20\u203225.307N, 26\u203250.160W; E08: 18\u203257.671N, 27\u203243.888W; D10: 19\u203234.629N, 25\u203259.594W;\nB05: 21\u203245.973N, 30\u203215.333W; C10: 20\u203215.2898N, 25\u203258.653W;\u2026",
+      "summary": "2026-11-30 To:.783N 073-32-00.362W and 40-19-38.780N 073-20-01.053W..\nThe vessel will deploy video systems at eight stations, with each deployment lasting approximately one hour. During hauling\noperations, the vessel will be operating at 4 knots or less with restricted maneuverability. Mariners are requested to use caution,\nmaintain a safe distance, and contact the vessel on VHF Channels 16 or\u2026",
       "status": "ACTIVE",
-      "since": "2026-11-18",
-      "location": "Sector New York, Submerged Lands Act (SLA)"
-    },
-    {
-      "chart": null,
-      "summary": "2026-11-19 To: 2027-03-31 Location: 40-31-59.:.120W Mariners are advised that the Wildlife Conservation Society will deploy three fully submerged acoustic recording Construction (Excluding (Excluding moorings near the northern end of Hudson Canyon, in proximity to the Seasonal Management Area for North Atlantic Right Whales, Lon:. Planned retrieval and redeployment is scheduled for March 2027.\u2026",
-      "status": "ACTIVE",
-      "since": "2026-11-19",
+      "since": "2026-11-30",
       "location": "Sector New York"
     },
     {
       "chart": null,
-      "summary": "2024-09-13 To: 2039-12-21 Location: : 2026-05-21 To: 2027-10-03 Location: 40-34-38....424W 40-34-30..672W 40-34-37..868W 40-34-38... Mariners report that only two feet of water at low tide and five feet of water at high tide when\ntransiting around the buoys 6 and 7 buoys at the southern entrance to Sheepshead Bay NY. Mariners are advice to transit the area with\nextreme caution.: 2026-05-28 To:\u2026",
+      "summary": "2026-05-21 To: 2027-10-03 Location: 40-34-38....424W 40-34-30..672W 40-34-37..868W 40-34-38... Mariners report that only two feet of water at low tide and five feet of water at high tide when\ntransiting around the buoys 6 and 7 buoys at the southern entrance to Sheepshead Bay NY. Mariners are advice to transit the area with\nextreme caution.: 2026-05-28 To: 2027-05-01 Location: 40-53-31..608W\u2026",
       "status": "ACTIVE",
+      "since": "2026-05-21",
+      "location": "Rockaway Inlet - Sheepshead"
+    },
+    {
+      "chart": null,
+      "summary": "2024-09-13 To: 2039-12-27 Location: . All mariners are requested to use\ncaution when transiting the area.: To: Location: 40.60444, Lat:.5701 Bridge Name: Loop State Pkwy Bridge From November 4, 2026 to February 28, 2027, between 7:00 a.m. and 6:00 p.m., a barge will be operated under Loop Parkway Bridge over Long Creek at mile 0.7 to perform bridge painting. A work platform will be Lon:\ninstalled\u2026",
+      "status": "TEMPORARY",
       "since": "2024-09-13",
-      "location": "Sheepshead Bay"
+      "location": "Shooters Island South Channel Wreck Lighted Buoy WR1 37374"
     }
   ],
   "disclaimer": "Extracted from USCG D1 LNM via keyword filtering. Verify against source PDF before underway."
